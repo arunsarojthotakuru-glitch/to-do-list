@@ -1,0 +1,136 @@
+/* ---------- BASE ---------- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #e8f0ff, #f0f9ff);
+}
+
+/* ---------- HEADER ---------- */
+.header {
+  background: #1E293B;
+  color: #F8FAFC;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 40px;
+}
+
+/* ---------- BUTTON ---------- */
+.button-container {
+  position: fixed;
+  bottom: 30px;
+  width: 100%;
+  text-align: center;
+}
+
+button {
+  padding: 14px 26px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background: #3B82F6;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2563EB;
+}
+
+/* ---------- CALENDAR ---------- */
+.hidden {
+  display: none;
+}
+
+#calendar {
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  background: #F8FAFC;
+}
+
+/* ---------- DAY CARD ---------- */
+.day-card {
+  padding: 12px;
+  border-radius: 12px;
+  min-height: 200px;
+  box-shadow: 0 4px 10px rgba(59,130,246,0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.day-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(59,130,246,0.3);
+}
+
+/* ---------- DATE ---------- */
+.date {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #1E3A8A;
+}
+
+/* ---------- TASK ---------- */
+.task {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  background: #DBEAFE;
+}
+
+.task input[type="text"] {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 12px;
+  outline: none;
+}
+
+/* ---------- DELETE ---------- */
+.delete-task {
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: #1E40AF;
+}
+
+/* ---------- ADD TASK BUTTON ---------- */
+.add-task-btn {
+  margin-top: 6px;
+  background: #BFDBFE;
+  border: none;
+  border-radius: 6px;
+  padding: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #1E3A8A;
+}
+
+.add-task-btn:hover {
+  background: #93C5FD;
+}
+
+/* ---------- COLOR PALETTE ---------- */
+.palette {
+  display: flex;
+  gap: 4px;
+  margin-left: 4px;
+}
+
+.color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 1px solid #1E40AF;
+}
